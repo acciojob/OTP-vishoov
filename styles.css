@@ -23,7 +23,7 @@ p{
 	text-align:center;
 }
 
-.code_container{
+.code-container{
 	display:flex;
 	gap:10px;
 	justify-content:center;
